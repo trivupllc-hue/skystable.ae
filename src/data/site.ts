@@ -11,7 +11,11 @@ export const site = {
   mapUrl: "https://maps.app.goo.gl/kfdHwSP7U9QduTgXA",
   streetAddress: "", // Add only the verified street address.
   openingHours: "", // Add confirmed public hours; never infer from preferred ride times.
-  socials: { instagram: "", tiktok: "", youtube: "" },
+  socials: {
+    instagram: "https://www.instagram.com/skystablez",
+    tiktok: "https://www.tiktok.com/@skystablesz",
+    youtube: "https://www.youtube.com/@skystablez",
+  },
   seo: {
     baseUrl: "https://skystable.ae",
     description:
